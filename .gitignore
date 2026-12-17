@@ -1,0 +1,28 @@
+# Compiled C/C++ and IDE output
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.dll
+*.so
+*.pdb
+*.dSYM/
+bin/
+obj/
+build/
+*.depend
+*.layout
+*.cbp
+.vscode/
+.idea/
+# Private materials and credentials
+Local_Materials/
+.env
+.env.*
+*.pem
+*.key
+# OS artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
